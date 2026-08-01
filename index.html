@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز دروس اللغة الفرنسية | مس شهد هشام</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #e74c3c;
+            --bg-color: #f9f9f9;
+            --text-color: #333;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        /* تنسيق قسم الصورة والتفاصيل */
+        .profile-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start; /* تغيير ليتناسب مع الصورة الطويلة */
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            gap: 2rem;
+        }
+
+        /* حاوية للصورة لتكون بارزة */
+        .profile-image-container {
+            flex: 1;
+            min-width: 300px; /* زيادة العرض ليتناسب مع الصورة */
+            height: auto; /* السماح للصورة بالارتفاع الطبيعي */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            overflow: hidden; /* للحفاظ على حواف مستديرة */
+        }
+
+        /* تنسيق الصورة نفسها */
+        .profile-poster {
+            width: 100%;
+            height: auto;
+            max-width: 400px; /* تحديد أقصى عرض */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .details {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .details h2 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        /* تنسيق أزرار الحجز */
+        .booking-section {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .booking-section h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .grades-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .grade-btn {
+            background-color: #25D366; /* لون الواتساب */
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .grade-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--primary-color);
+            color: white;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>تعلم الفرنسية مع مس شهد هشام</h1>
+        <p>بوابتك للتفوق وإتقان اللغة الفرنسية بأحدث طرق التدريس</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- قسم التفاصيل والصورة -->
+        <section class="profile-section">
+            <div class="profile-image-container">
+                <!-- تم استبدال نائب الصورة بالصورة الكاملة -->
+                <img src="image_3.png" alt="ملصق ترويجي لمس شهد هشام" class="profile-poster">
+            </div>
+            <div class="details">
+                <h2>لماذا تختار دروسنا؟</h2>
+                <p>تقدم مس شهد هشام تجربة تعليمية متكاملة للطلاب من جميع المراحل الدراسية (الإعدادية لغات والثانوية). راجع الملصق الترويجي للحصول على لمحة سريعة عن خدماتنا المتميزة:</p>
+                <ul>
+                    <li>تأسيس لغوي قوي ومناهج ممتعة.</li>
+                    <li>تركيز على مهارات النطق والاستماع (parler français avec confiance).</li>
+                    <li>متابعة مستمرة وتدريبات عملية.</li>
+                    <li>نتائج مضمونة وتفوق في الامتحانات.</li>
+                </ul>
+                <p><strong>طريقة الحجز:</strong> اختر الصف الدراسي الخاص بك من الأسفل وسيتم تحويلك مباشرة للتواصل معنا عبر الواتساب لتأكيد الحجز ومعرفة المواعيد المتاحة.</p>
+            </div>
+        </section>
+
+        <!-- قسم اختيار الصفوف الدراسية -->
+        <section class="booking-section">
+            <h3>اختر صفك الدراسي للحجز</h3>
+            <div class="grades-grid">
+                <!-- روابط الواتساب مجهزة برقم الهاتف ورسالة تلقائية -->
+                <a href="https://wa.me/201272414240?text=مرحباً،%20أريد%20الاستفسار%20عن%20حجز%20دروس%20الفرنساوي%20للصف%20الأول%20الإعدادي" class="grade-btn" target="_blank">الصف الأول الإعدادي</a>
+                
+                <a href="https://wa.me/201272414240?text=مرحباً،%20أريد%20الاستفسار%20عن%20حجز%20دروس%20الفرنساوي%20للصف%20الثاني%20الإعدادي" class="grade-btn" target="_blank">الصف الثاني الإعدادي</a>
+                
+                <a href="https://wa.me/201272414240?text=مرحباً،%20أريد%20الاستفسار%20عن%20حجز%20دروس%20الفرنساوي%20للصف%20الثالث%20الإعدادي" class="grade-btn" target="_blank">الصف الثالث الإعدادي</a>
+                
+                <a href="https://wa.me/201272414240?text=مرحباً،%20أريد%20الاستفسار%20عن%20حجز%20دروس%20الفرنساوي%20للصف%20الأول%20الثانوي" class="grade-btn" target="_blank">الصف الأول الثانوي</a>
+                
+                <a href="https://wa.me/201272414240?text=مرحباً،%20أريد%20الاستفسار%20عن%20حجز%20دروس%20الفرنساوي%20للصف%20الثاني%20الثانوي" class="grade-btn" target="_blank">الصف الثاني الثانوي</a>
+                
+                <a href="https://wa.me/201272414240?text=مرحباً،%20أريد%20الاستفسار%20عن%20حجز%20دروس%20الفرنساوي%20لأولى%20بكالوريا" class="grade-btn" target="_blank">أولى بكالوريا</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة - منصة مس شهد هشام للغة الفرنسية</p>
+        <p>تم إنشاء وتصميم الموقع بواسطة: عبدالله هشام عوف</p>
+    </footer>
+
+</body>
+</html>
